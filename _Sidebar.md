@@ -14,6 +14,7 @@
 - [5.0.0](https://github.com/MobileByteLabs/kmp-remote-config/wiki/5.0.0)
 - [5.0.1](https://github.com/MobileByteLabs/kmp-remote-config/wiki/5.0.1)
 - [5.0.3](https://github.com/MobileByteLabs/kmp-remote-config/wiki/5.0.3)
+- [5.0.4](https://github.com/MobileByteLabs/kmp-remote-config/wiki/5.0.4)
 
 **Remote Config**
 - [Claude Ai Setup](https://github.com/MobileByteLabs/kmp-remote-config/wiki/CLAUDE_AI_SETUP)
